@@ -1,0 +1,31 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# Compiled files
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Editor and AI configurations
+.continue/
+.vscode/
+.idea/
+
+# Logs and test outputs
+*.log
+build_log.txt
+test_output.txt
+
+# Environment variables
+.env
+.env.*

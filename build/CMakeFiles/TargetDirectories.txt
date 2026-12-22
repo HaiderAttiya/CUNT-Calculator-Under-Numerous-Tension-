@@ -1,6 +1,0 @@
-C:/Projects/Calculator/build/CMakeFiles/CalculatorEngine.dir
-C:/Projects/Calculator/build/CMakeFiles/Calculator.dir
-C:/Projects/Calculator/build/CMakeFiles/CalculatorTests.dir
-C:/Projects/Calculator/build/CMakeFiles/RUN_TESTS.dir
-C:/Projects/Calculator/build/CMakeFiles/ALL_BUILD.dir
-C:/Projects/Calculator/build/CMakeFiles/ZERO_CHECK.dir
