@@ -1,0 +1,49 @@
+Using Visual Studio: C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools
+'vswhere.exe' is not recognized as an internal or external command,
+operable program or batch file.
+Using CMake: cmake
+Cleaning build directory...
+-- Selecting Windows SDK version 10.0.28000.0 to target Windows 10.0.26300.
+-- The CXX compiler identification is MSVC 19.52.37032.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (1.4s)
+-- Generating done (0.0s)
+[33mCMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_BUILD_TYPE
+
+[0m
+-- Build files have been written to: C:/Projects/Calculator/build
+MSBuild version 18.13.2-1.26607.2+b9476667e for .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule C:/Projects/Calculator/CMakeLists.txt
+  CalculatorEngine.cpp
+  History.cpp
+  Memory.cpp
+  Generating Code...
+  CalculatorEngine.vcxproj -> C:\Projects\Calculator\build\Release\CalculatorEngine.lib
+  Building Custom Rule C:/Projects/Calculator/CMakeLists.txt
+  main.cpp
+  CalculatorWindow.cpp
+  Generating Code...
+  Calculator.vcxproj -> C:\Projects\Calculator\build\Release\Calculator.exe
+  Building Custom Rule C:/Projects/Calculator/CMakeLists.txt
+  CalculatorTests.cpp
+  CalculatorTests.vcxproj -> C:\Projects\Calculator\build\Release\CalculatorTests.exe
+  Building Custom Rule C:/Projects/Calculator/CMakeLists.txt
+Test project C:/Projects/Calculator/build
+    Start 1: CalculatorTests
+1/1 Test #1: CalculatorTests ..................   Passed    0.02 sec
+
+[0;32m100% tests passed[0;0m, 0 tests failed[0;0m out of 1
+
+Total Test time (real) =   0.04 sec
+
+Build succeeded. Executable: C:\Projects\Calculator\build\Release\Calculator.exe
+EXITCODE=0 

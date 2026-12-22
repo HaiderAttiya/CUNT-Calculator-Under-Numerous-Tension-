@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Projects/Calculator/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
